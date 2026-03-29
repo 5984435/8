@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I Wasted $31,000 and 14 Months Before I Found This 21-Day Focus System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:wght@300;400&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink:          #1a1208;
+      --warm-mid:     #5c4a2a;
+      --accent:       #c8622a;
+      --accent-light: #f0e0d0;
+      --paper:        #faf7f2;
+      --rule:         #e0d8cc;
+      --serif:        'Playfair Display', Georgia, serif;
+      --body:         'Source Serif 4', Georgia, serif;
+      --mono:         'DM Mono', monospace;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: var(--body);
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── Topbar ── */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--ink);
+      padding: 0 32px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .topbar-pub {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--accent-light);
+    }
+    .topbar-meta {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--warm-mid);
+    }
+
+    /* ── Article container ── */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 32px 120px;
+    }
+
+    /* ── Hero ── */
+    .hero {
+      padding: 72px 0 48px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 56px;
+    }
+    .tag-pill {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 9px;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 4px 12px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--ink);
+      letter-spacing: -.02em;
+      margin-bottom: 24px;
+      max-width: 680px;
+    }
+    .subtitle {
+      font-family: var(--body);
+      font-size: 1.15rem;
+      font-weight: 300;
+      color: var(--warm-mid);
+      line-height: 1.65;
+      border-left: 3px solid var(--accent);
+      padding-left: 20px;
+      margin-bottom: 0;
+      max-width: 600px;
+    }
+
+    /* ── Body typography ── */
+    .article-body {
+      max-width: 680px;
+    }
+    p {
+      font-family: var(--body);
+      font-size: 1.0625rem;
+      font-weight: 300;
+      line-height: 1.85;
+      color: var(--ink);
+      margin-bottom: 1.75em;
+    }
+    p strong {
+      font-weight: 400;
+      color: var(--ink);
+    }
+    p em {
+      font-style: italic;
+    }
+
+    /* ── Section header ── */
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      margin: 56px 0 28px;
+    }
+    .section-num {
+      font-family: var(--mono);
+      font-size: 9px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-light);
+      padding: 4px 10px;
+      flex-shrink: 0;
+    }
+    .section-header h2 {
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    /* ── Pull quote ── */
+    .pullquote {
+      border-left: 4px solid var(--accent);
+      background: var(--accent-light);
+      padding: 28px 36px;
+      margin: 48px 0;
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-style: italic;
+      line-height: 1.55;
+      color: var(--ink);
+    }
+    .pullquote cite {
+      display: block;
+      font-family: var(--mono);
+      font-size: 9px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--warm-mid);
+      font-style: normal;
+      margin-top: 14px;
+    }
+
+    /* ── Callout box ── */
+    .callout {
+      background: var(--ink);
+      color: var(--accent-light);
+      padding: 28px 36px;
+      border-radius: 2px;
+      margin: 48px 0;
+    }
+    .callout-label {
+      font-family: var(--mono);
+      font-size: 9px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .callout p {
+      color: var(--accent-light);
+      font-size: .98rem;
+      font-weight: 300;
+      margin-bottom: 0;
+    }
+
+    /* ── Divider ── */
+    .divider {
+      text-align: center;
+      margin: 52px 0;
+      color: var(--rule);
+      font-size: 18px;
+      letter-spacing: 14px;
+    }
+
+    /* ── Article image ── */
+    .article-img {
+      margin: 44px 0;
+    }
+    .article-img img {
+      width: 100%;
+      border-radius: 2px;
+      display: block;
+    }
+    .article-img figcaption {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--warm-mid);
+      margin-top: 10px;
+    }
+
+    /* ── Tags ── */
+    .tags {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 56px;
+      padding-top: 32px;
+      border-top: 1px solid var(--rule);
+    }
+    .tag {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--warm-mid);
+      border: 1px solid var(--rule);
+      padding: 6px 14px;
+      border-radius: 2px;
+    }
+
+    /* ── CTA Newsletter ── */
+    .cta-wrapper {
+      background: var(--ink);
+      padding: 72px 32px;
+      margin-top: 0;
+    }
+    .cta-inner {
+      max-width: 620px;
+      margin: 0 auto;
+    }
+    .cta-eyebrow {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+    .cta-eyebrow span {
+      display: inline-block;
+      width: 28px;
+      height: 1px;
+      background: var(--accent);
+      vertical-align: middle;
+      margin-right: 10px;
+    }
+    .cta-heading {
+      font-family: var(--serif);
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+      font-weight: 700;
+      color: #faf7f2;
+      line-height: 1.2;
+      margin-bottom: 18px;
+      letter-spacing: -.01em;
+    }
+    .cta-heading em {
+      color: var(--accent);
+      font-style: italic;
+    }
+    .cta-body {
+      font-family: var(--body);
+      font-size: .98rem;
+      font-weight: 300;
+      color: #b8a898;
+      line-height: 1.75;
+      margin-bottom: 32px;
+    }
+    .cta-bullets {
+      list-style: none;
+      margin-bottom: 36px;
+    }
+    .cta-bullets li {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      letter-spacing: .05em;
+      color: #d0c4b4;
+      padding: 9px 0;
+      border-bottom: 1px solid rgba(255,255,255,.06);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .cta-bullets li::before {
+      content: '→';
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+    .cta-form { margin-bottom: 16px; }
+    .cta-wrapper .seva-fields {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 12px;
+      width: 100%;
+    }
+    .cta-wrapper .formkit-field {
+      flex: 1 1 auto;
+    }
+    .formkit-input {
+      width: 100%;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: 2px;
+      padding: 14px 18px;
+      font-family: var(--mono);
+      font-size: 13px;
+      color: #faf7f2;
+      outline: none;
+    }
+    .formkit-input::placeholder { color: #6b5a4a; opacity: 1; }
+    .formkit-input:focus { border-color: var(--accent); }
+    .formkit-submit {
+      flex: 0 0 auto;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 2px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background .2s;
+      padding: 14px 28px;
+    }
+    .formkit-submit:hover { background: #a8501e; }
+    .cta-disclaimer {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      letter-spacing: .06em;
+      color: #6b5a4a;
+      line-height: 1.6;
+      margin-top: 16px;
+    }
+    .cta-disclaimer strong {
+      color: #a0907e;
+      font-weight: 500;
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      .container { padding: 0 20px 80px; }
+      .hero { padding: 48px 0 32px; }
+      .topbar { padding: 0 20px; }
+      .cta-wrapper { padding: 48px 20px; }
+      .cta-wrapper .seva-fields { flex-wrap: wrap; }
+      .pullquote { padding: 20px 24px; font-size: 1.1rem; }
+      .callout { padding: 20px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Topbar -->
+  <nav class="topbar">
+    <span class="topbar-pub">Julian Locke</span>
+    <span class="topbar-meta">Focus &amp; Performance · 8 min read</span>
+  </nav>
+
+  <div class="container">
+
+    <!-- Hero -->
+    <header class="hero">
+      <div class="tag-pill">Focus &amp; Performance</div>
+      <h1>I Wasted $31,000 and 14 Months Before I Found This 21-Day Focus System</h1>
+      <p class="subtitle">You don't have a discipline problem. Your environment is engineered against you — and there's a structural fix that 24-year-old millionaires are quietly using while you scroll.</p>
+    </header>
+
+    <!-- Article Body -->
+    <div class="article-body">
+
+      <!-- HOOK -->
+      <p>You are not distracted. You are addicted. And every time you mistake addiction for laziness and reach for another dose of self-discipline, you make it worse.</p>
+
+      <p>Here's the number that should disgust you: the average smartphone user checks their device 96 times per day. Once every ten minutes across a 16-hour waking window. That's 96 context switches — and cognitive science at the University of California Irvine puts the recovery cost of each one at 23 minutes before your brain returns to genuinely deep focus. Run that math and you'll understand why you've been "working" for 8 hours and produced something you could've done in 90 minutes. It's not your fault. But it is your problem.</p>
+
+      <p>People living in Japan's Edo period received in an entire year what you receive before noon on a Tuesday. That's the actual ratio historians and information researchers use when measuring cognitive load across centuries. Your brain is ancient hardware running modern software, and the software is winning. The fog you feel at 3pm — the inability to sit with a hard problem for more than six minutes without reaching for your phone — that's not weakness. That's a system overwhelmed by a war it wasn't built to fight.</p>
+
+      <!-- Hero illustration -->
+      <figure class="article-img">
+        <img src="img-1.png" alt="A solitary figure at a desk, surrounded by a spiral of glowing notifications and screens pulling in every direction, while a single beam of focused light points forward">
+        <figcaption>The war for your attention is not fought with weapons. It's fought with design.</figcaption>
+      </figure>
+
+      <div class="divider">• • •</div>
+
+      <!-- FAILURE CONFESSION -->
+      <p>I'll tell you exactly how stupid I was. In 2022, I launched a consulting business from zero. I had a product, a positioning strategy, and a spreadsheet showing how I'd hit $80,000 in year-one revenue if I executed on plan. I did not execute on plan. I spent an average of 3.4 hours every single day consuming content about business, entrepreneurship, and productivity — while my actual business flatlined at $3,100 in total revenue for the first year. I tracked my screen time for one brutal week in month eleven: 23.8 hours on my phone. In seven days. More than I spent doing billable work.</p>
+
+      <p>I lost two clients because I missed delivery windows. I passed on a partnership that would have been worth $40,000 — I didn't have the mental bandwidth to evaluate the contract properly. I was exhausted from doing nothing. I'd sit at my desk for two hours, produce four paragraphs and one half-written email, and feel genuinely depleted. I blamed my sleep. I blamed my city. I blamed everything except the $31,000 I'd buried in the gap between knowing what to do and actually doing it — while 96 little dopamine hits a day convinced me I was staying informed.</p>
+
+      <p>Then I came across a framework that top-performing entrepreneurs had been using quietly for years — a structured period of deliberate isolation from distraction that researchers and practitioners call Monk Mode. A 24-year-old who had built a business generating $46 million in revenue before most people his age had a serious job talked about it in an interview. He wasn't the only one. Once I looked, I found it everywhere among people who were actually building things. I tried it. In year two, I grew my business revenue 26 times over year one. Not 26 percent. 26 times.</p>
+
+      <!-- Illustration 2 -->
+      <figure class="article-img">
+        <img src="img-2.png" alt="A monk's cell — spare desk, single lamp, no phone, open notebook — warm amber light, austere but powerful">
+        <figcaption>Monk Mode is not mysticism. It is environmental engineering.</figcaption>
+      </figure>
+
+      <!-- MECHANISM -->
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2>Why Environment Beats Discipline Every Time</h2>
+      </div>
+
+      <p>The entire personal development industry is built on selling you the idea that the problem is inside you. Your mindset. Your habits. Your morning routine. Fix yourself and the results will follow. This is partly true and mostly wrong — because it ignores the fact that your brain is not operating in a vacuum. It's operating inside an environment specifically designed by some of the most sophisticated behavioral engineers on earth to extract your attention 96 times a day. You are not fighting your laziness. You are fighting $3 billion in annual engineering budget.</p>
+
+      <p>The mechanism is simple. Your brain has a finite processing capacity at any given moment — cognitive scientists call it working memory, and the research consistently puts the functional limit at roughly four complex pieces of information simultaneously. Every notification is a query that your brain has to process, even if you don't consciously respond. Every unanswered text you're aware of is running a background process. Every social media feed you've checked in the last hour has deposited comparison data your brain is now quietly computing against your own life. By the time you sit down to do the actual work — the writing, the building, the thinking — 60% of your available processing capacity is already occupied by cognitive garbage you never consciously invited in.</p>
+
+      <p>Motivation cannot overcome a 60% handicap. Neither can discipline. The only thing that can overcome a 60% handicap is removing the source of the drain — which means engineering your environment so the high-leverage work becomes the path of least resistance instead of the path of most resistance.</p>
+
+      <div class="pullquote">
+        You are not fighting your laziness. You are fighting $3 billion in annual engineering budget designed to keep you scrolling.
+        <cite>— The attention economy, explained plainly</cite>
+      </div>
+
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2>The Four-Pillar Structure</h2>
+      </div>
+
+      <p>Monk Mode is a deliberately bounded period — minimum 21 days, up to 90 — where you simultaneously impose four environmental changes. Not one. Not two. All four. The combination creates a compounding effect: each change amplifies the others, and together they reduce cognitive drain to near zero while pointing your freed-up capacity at your highest-leverage work. Here's the mechanism behind each.</p>
+
+      <p><strong>First: a hard limit on social media with full notification blackout.</strong> Not "I'll try to use it less." A specific rule — one hour per day, accessed only in a defined time window, with every notification disabled. Not silenced. Disabled. The difference matters: a silenced notification still creates a background process in your brain as soon as you become aware it exists. "I wonder what that was." That wondering is the tax. Six of those per hour and your prefrontal cortex — the part responsible for long-term planning and deep focus — is running hot trying to manage social threat-detection instead of doing your work. The notification blackout eliminates the query before it enters the system.</p>
+
+      <p>Beyond the screen limits, there's a subtler social element: during the 21-day period, you reduce the amount of cognitive bandwidth you allocate to other people's opinions of you. That sounds harsh. But consider what you're actually doing when you check whether someone replied, whether they liked your post, whether your message was read. You're running a social status evaluation — an evolutionary survival program that is ancient, powerful, and in the context of your business goals, completely useless. The brain cannot run a social threat scan and build something new at the same time. Choose one.</p>
+
+      <!-- Illustration 3 -->
+      <figure class="article-img">
+        <img src="img-3.png" alt="A phone face-down on a desk next to a focused, open notebook and pen — minimalist composition, warm earthy tones, deliberate stillness">
+        <figcaption>The most powerful productivity tool is the notification you never saw.</figcaption>
+      </figure>
+
+      <p><strong>Second: movement three times per week, minimum.</strong> Not because exercise is virtuous — you know that already and it hasn't moved you. Because cardiovascular activity triggers the release of BDNF — brain-derived neurotrophic factor — which Harvard Medical School researcher Dr. John Ratey has spent two decades documenting as essentially fertilizer for new neural connections. Thirty minutes of elevated heart rate, three times per week. That's the threshold. Below that, you're not getting the neurological benefit. Above it, you're building the physical substrate for faster thinking, better pattern recognition, and stronger impulse control. The cognitive fog you feel when you skip three weeks of movement is not imagined. It's measurable.</p>
+
+      <p><strong>Third: ten minutes of breathwork each morning.</strong> Four seconds of nasal inhalation while expanding the abdomen — not the chest, the abdomen, where the diaphragm actually engages — followed by six seconds of controlled exhalation. The 4-6 ratio activates the parasympathetic nervous system and measurably reduces cortisol within a single session, according to research published in <em>Frontiers in Human Neuroscience</em> in 2017. When you first try this, you'll lose the thread within 90 seconds. A sound. A thought about dinner. A phantom awareness of your phone. That's the whole point. The practice is noticing the distraction and returning to the breath without drama. Do that a hundred times over ten minutes and you have just trained your prefrontal cortex in exactly the way a muscle responds to resistance — by getting stronger. This is not mysticism. It's repetitive cognitive exercise with documented neurological outcomes.</p>
+
+      <p><strong>Fourth: cut processed food and alcohol for the duration.</strong> Systemic inflammation — triggered by ultra-processed food, seed oils, alcohol, and refined sugar — directly impairs prefrontal cortex function. This is not a wellness opinion. It's a mechanism documented across peer-reviewed endocrinology and neuroscience research going back to the early 2000s. You are literally handicapping the part of your brain responsible for long-term planning every time you drink on a Wednesday or eat garbage you pulled out of a freezer. During the 21-day period: protein, vegetables, fruit, unprocessed grains. Nothing with more than five ingredients on the label. Your decision-making capacity will feel qualitatively different within the first week. Most people mistake that feeling for the placebo effect. It isn't.</p>
+
+      <div class="callout">
+        <div class="callout-label">The Compounding Effect</div>
+        <p>Each pillar reduces cognitive drain. Together, they redirect your freed-up processing capacity toward your highest-leverage work. The result isn't incremental — it's structural. You're not working harder. You're working with a full CPU instead of a compromised one.</p>
+      </div>
+
+      <!-- Illustration 4 -->
+      <figure class="article-img">
+        <img src="img-4.png" alt="Four architectural columns supporting a single beam of light — each column labeled with a simple symbol: a phone with X, a running figure, lungs breathing, a plate of food — dark ink palette with accent orange">
+        <figcaption>Four constraints. One compounding outcome.</figcaption>
+      </figure>
+
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2>Why 21 Days — and Why You'll Fail Before That</h2>
+      </div>
+
+      <p>The 21-day minimum exists because of habit formation research — specifically, work tracking behavior automaticity at University College London that put the lower threshold for a new behavior becoming default at 21 days, with the average across all habit types sitting closer to 66. Below 21 days, you're fighting your old patterns every single morning. It's effortful. It requires willpower. Above it, the new configuration starts to feel like the baseline, and the old one starts to feel like the deviation. The compound interest of consistency only kicks in after the initial infrastructure is built. Before that, you're just doing expensive maintenance.</p>
+
+      <p>The single mistake that kills Monk Mode before day four is setting the opening target too high. I've watched people come out of years of sedentary, distraction-saturated living and announce they're going cold turkey on all screens, training twice a day, meditating for an hour, and eating only vegetables. They're done by Thursday. The crash between the life they've been living and the standard they've set is too violent. Willpower is a depletable resource — the research on ego depletion by Roy Baumeister at Florida State University is clear on this — and if you spend all of it fighting the gap between your current behavior and an impossible new standard, you have nothing left for the actual work.</p>
+
+      <p>Start at 60% of what you think you can maintain. The goal is not purity. The goal is continuity. Twenty-one consecutive days of imperfect Monk Mode will do more for your output than three days of a perfect protocol followed by collapse. Once the 21 days are complete, extend to 30. Then 60. Then 90, which is the outer edge practitioners recommend before returning to a normal operating rhythm. If you make it 90 days, you won't recognize what you're capable of — because you'll have rebuilt the environment your capacity actually needs to run at its ceiling.</p>
+
+      <div class="pullquote">
+        The goal is not purity. The goal is continuity. 21 imperfect days will do more than 3 perfect ones followed by collapse.
+        <cite>— The only rule that actually matters</cite>
+      </div>
+
+      <div class="divider">• • •</div>
+
+      <!-- Illustration 5 -->
+      <figure class="article-img">
+        <img src="img-5.png" alt="A single road diverging in twilight — one path lit by phone glow and social media colors, chaotic; the other path dark, narrow, and lit by a distant focused point of warm light — cinematic wide shot">
+        <figcaption>Two paths. One compounds. One keeps you exactly where you are.</figcaption>
+      </figure>
+
+      <!-- DIRECTIVE -->
+      <p>Pick a start date. Not next Monday. Not after the conference, the holiday, the thing you're waiting to feel ready for. Today. Open your calendar and mark 21 days from now. Four rules for those 21 days: social media capped at one hour with all notifications disabled, movement three times this week, ten minutes of breathwork every morning before you touch your phone, no alcohol and no processed food. That's the entire framework. Write it down on a physical piece of paper and put it somewhere you'll see it when you wake up.</p>
+
+      <p>The resistance you feel right now — the urge to modify the rules before you start, to make exceptions for Saturday, to promise yourself you'll do a lighter version — that resistance is the exact cognitive pattern that kept you producing $3,100 a year while you were capable of 26 times that. The rules don't need to be modified. You need to run them as written for long enough that they stop feeling like constraints and start feeling like infrastructure. That happens at day 21. Not day three. Not day seven when it gets hard. Day twenty-one.</p>
+
+      <p>The 24-year-olds generating $46 million aren't smarter than you. They're not more talented. They built an environment that makes deep work the default, and they protected it with the ferocity most people reserve for things that don't matter. You know what you need to do. You've known for months. The question is whether you're going to spend the next 21 days executing, or the next 21 days building a more elaborate explanation for why you haven't started yet. One of those gets the result. You already know which one. Stop reading. Start the clock.</p>
+
+    </div><!-- /.article-body -->
+
+    <!-- Tags -->
+    <div class="tags">
+      <span class="tag">Productivity</span>
+      <span class="tag">Self Improvement</span>
+      <span class="tag">Focus</span>
+      <span class="tag">Entrepreneurship</span>
+      <span class="tag">Mental Performance</span>
+    </div>
+
+  </div><!-- /.container -->
+
+  <!-- Newsletter CTA -->
+  <section class="cta-wrapper">
+    <div class="cta-inner">
+      <div class="cta-eyebrow"><span></span>Julian Locke · Private Newsletter</div>
+      <h2 class="cta-heading">What Medium Won't<br><em>Let Me Publish.</em></h2>
+      <p class="cta-body">
+        The ideas in this article are just the surface. I send one email with the kind of thinking that gets flagged, throttled, or quietly buried on every major platform. No algorithm. No editor. No filter.
+      </p>
+      <ul class="cta-bullets">
+        <li>How the world actually works — the mechanics they don't teach in school</li>
+        <li>The real psychology of money, power, and leverage</li>
+        <li>How to use your subconscious mind the way high-performers actually do it</li>
+        <li>The conversations that happen behind closed doors — and what to do with them</li>
+        <li>Moves that look counterintuitive from the outside, but compound quietly</li>
+      </ul>
+      <div class="cta-form" id="cta-form-wrap">
+        <div class="seva-fields">
+          <div class="formkit-field">
+            <input class="formkit-input" id="brevo-email-input" type="email" placeholder="your@email.com" required aria-label="Email Address" />
+          </div>
+          <button class="formkit-submit" id="brevo-submit-btn" type="button">Get Access</button>
+        </div>
+      </div>
+      <p class="cta-disclaimer">
+        <strong>Only register if you're serious about changing your life. Casual readers need not apply.</strong>
+      </p>
+    </div>
+  </section>
+
+  <script>
+  (function() {
+    var btn    = document.getElementById('brevo-submit-btn');
+    var input  = document.getElementById('brevo-email-input');
+    var wrap   = document.getElementById('cta-form-wrap');
+
+    if (!btn || !input) return;
+
+    btn.addEventListener('click', function() {
+      var email = input.value.trim();
+      if (!email || !input.checkValidity()) {
+        input.reportValidity();
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'Sending\u2026';
+
+      var formData = new FormData();
+      formData.append('EMAIL', email);
+      formData.append('email_address_check', '');
+      formData.append('locale', 'en');
+
+      fetch('https://fed3751b.sibforms.com/serve/MUIFACcwIB8ljAOF_HJ3nRb6_xUQclwKk8xpimBlsoH36ZoiNH76gKig7QFcdUvJiRnnm3VAvM_9n301ZdTJgNmxZRqhx0i24A3XgWLWChoRRpxb7dTln2W8m3GCQtN8Tl3l_Nn6-7J6yZYR1AODxCB5vAXA4-__EpcPhe1Hw8eg1pwCKDmSCht1j9mpjjU9-rDF-UWc9OMp_uzDVA==', {
+        method: 'POST',
+        body: formData,
+        mode: 'no-cors'
+      })
+      .then(function() {
+        wrap.innerHTML = [
+          '<div style="',
+          'background:rgba(200,98,42,.15);',
+          'border:1px solid #c8622a;',
+          'border-radius:2px;',
+          'padding:18px 28px;',
+          'font-family:var(--mono,monospace);',
+          'font-size:12px;',
+          'letter-spacing:.12em;',
+          'color:#ffffff;',
+          'text-align:center;',
+          'text-transform:uppercase;',
+          '">',
+          '\u2713\u2002 You\u2019re in. Please check your spam folder.',
+          '</div>'
+        ].join('');
+      });
+    });
+
+    input.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter') btn.click();
+    });
+  })();
+  </script>
+
+</body>
+</html>
